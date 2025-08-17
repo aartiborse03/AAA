@@ -1,0 +1,16 @@
+{
+  "name": "ai-time-tracker-dashboard",
+  "projectSettings": { "framework": "nextjs" },
+  "files": [
+    { "file": "package.json", "data": "<base64>" },
+    { "file": "next.config.js", "data": "<base64>" },
+    { "file": "tsconfig.json", "data": "<base64>" },
+    { "file": "tailwind.config.ts", "data": "<base64>" },
+    { "file": "postcss.config.js", "data": "<base64>" },
+    { "file": "app/layout.tsx", "data": "<base64>" },
+    { "file": "app/page.tsx", "data": "<base64>" },
+    { "file": "app/(routes)/timeline/page.tsx", "data": "<base64>" },
+    { "file": "data/mock.json", "data": "<base64>" }
+  ],
+  "target": "production"
+}
